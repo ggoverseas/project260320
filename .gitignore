@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+.env
+*.log
+uploads/
+anonymous_pdfs/
+data/
+__pycache__/
+*.pyc
+
+# 测试数据（不上传）
+2026.1/
